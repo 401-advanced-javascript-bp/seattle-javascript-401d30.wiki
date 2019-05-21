@@ -38,3 +38,9 @@ TRACE: used to retrieve the hops that a request takes to round trip from the ser
 OPTIONS: used to retrieve the server capabilities. On the client-side, it can be used to modify the request based on what the server can support.
 
 Please see the article for full details.
+
+Additional sources:
+
+[The HTTP Reference](https://code-maze.com/the-http-reference/)
+
+[REST API Tutorial](https://www.restapitutorial.com/lessons/httpmethods.html)
