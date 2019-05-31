@@ -1,4 +1,5 @@
 [Introduction to JSON Web Tokens](https://jwt.io/introduction/)
+
 Excerpt
 
 What is JSON Web Token?
@@ -23,35 +24,11 @@ Therefore, a JWT typically looks like the following.
 
 xxxxx.yyyyy.zzzzz
 
-Let's break down the different parts.
-
-Header
-The header typically consists of two parts: the type of the token, which is JWT, and the signing algorithm being used, such as HMAC SHA256 or RSA.
-
-For example:
-
-{
-  "alg": "HS256",
-  "typ": "JWT"
-}
-Then, this JSON is Base64Url encoded to form the first part of the JWT.
-
-Payload
-The second part of the token is the payload, which contains the claims. Claims are statements about an entity (typically, the user) and additional data. There are three types of claims: registered, public, and private claims.
-
-Signature
-To create the signature part you have to take the encoded header, the encoded payload, a secret, the algorithm specified in the header, and sign that.
-
-For example if you want to use the HMAC SHA256 algorithm, the signature will be created in the following way:
-
-HMACSHA256(
-  base64UrlEncode(header) + "." +
-  base64UrlEncode(payload),
-  secret)
-The signature is used to verify the message wasn't changed along the way, and, in the case of tokens signed with a private key, it can also verify that the sender of the JWT is who it says it is.
+See link above for further information.
 
 
 Additional resources:
+
 [If You Can Decode JWT, How Are They Secure?](https://stackoverflow.com/questions/27301557/if-you-can-decode-jwt-how-are-they-secure)
 
 [JSON Web Token](https://www.npmjs.com/package/jsonwebtoken)
