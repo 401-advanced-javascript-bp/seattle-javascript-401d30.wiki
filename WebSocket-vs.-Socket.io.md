@@ -1,4 +1,5 @@
 [WebSocket vs Socket.io](https://www.educba.com/websocket-vs-socket-io/)
+
 Excerpt
 
 **WebSocket :**
@@ -34,3 +35,15 @@ I handle all the degradation of your technical alternatives to get full duplex c
 It also handles the various support level and the inconsistencies from the browser.
 It also gives the additional feature room support for basic publish infrastructure and thinks like automatic reconnect.
 Currently, AFAIK is the most used one and easier to help with vanilla web sockets.
+
+Additional resources:
+
+[WebSocket](https://en.wikipedia.org/wiki/WebSocket)
+
+[Socket.io Tutorial](https://www.tutorialspoint.com/socket.io/)
+
+[Socket.io Server API](https://socket.io/docs/server-api)
+
+[Socket.io Client API](https://socket.io/docs/client-api)
+
+[Socket.io Client Tool](https://amritb.github.io/socketio-client-tool/)
