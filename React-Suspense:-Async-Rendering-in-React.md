@@ -1,4 +1,5 @@
 [React Suspense: Async Rendering in React](https://blog.logrocket.com/async-rendering-in-react-with-suspense-5d0eaac886c8/)
+
 Excerpt
 
 **What is React Suspense?**
@@ -38,6 +39,7 @@ When initiating createResource, a function is passed which is expected to return
 The function can then be used in a render function to display the results.
 
 **Additional Resources**
+
 [Dan Abramov - Suspense!](https://www.youtube.com/watch?v=6g3g0Q_XVb4)
 
 [Async Redux Actions with Redux Thunk](https://alligator.io/redux/redux-thunk/)
