@@ -7,8 +7,13 @@ React Native is like React, but it uses native components instead of web compone
 Take the tutorial in the link below for more information.
 
 Additional Resources:
+
 [React Native - Learn the Basics](https://facebook.github.io/react-native/docs/tutorial)
+
 [Ejecting](https://docs.expo.io/versions/latest/expokit/eject/)
+
 [React Native](https://facebook.github.io/react-native/)
+
 [expo.io](https://expo.io/)
+
 [snack.expo.io](https://snack.expo.io/)
